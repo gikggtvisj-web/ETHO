@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="311514" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/AMHARA.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] AMHARA TV
+http://localhost/ch/311514_
+#EXTINF:-1 tvg-id="717312" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/ARARA%20.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] ARARA TV
+http://localhost/ch/717312_
+#EXTINF:-1 tvg-id="311505" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/ARTS.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] ARTS TV
+http://localhost/ch/311505_
+#EXTINF:-1 tvg-id="311507" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/CHRIST-ARMY.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] CHRIST ARMY TV
+http://localhost/ch/311507_
+#EXTINF:-1 tvg-id="311526" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/EBS.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] EBS TV
+http://localhost/ch/311526_
+#EXTINF:-1 tvg-id="311510" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/ERITV.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] ERI TV
+http://localhost/ch/311510_
+#EXTINF:-1 tvg-id="311509" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/ETH-ADDIS.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] ETH ADDIS TV
+http://localhost/ch/311509_
+#EXTINF:-1 tvg-id="311517" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/ETV.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] ETV
+http://localhost/ch/311517_
+#EXTINF:-1 tvg-id="311523" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/KANA.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] KANA TV
+http://localhost/ch/311523_
+#EXTINF:-1 tvg-id="311512" tvg-logo="http://103.176.90.154/picons/logos/AFRICA/TV-9-ETHIO.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] TV 9 ETHIO
+http://localhost/ch/311512_
+#EXTINF:-1 tvg-id="717309" tvg-logo="http://103.176.90.118/picons/logos/logos/ZAWYA.png" group-title="[AF] AFRIQUE LES AUTRES",[ETHO] ZAWYA TV
+http://localhost/ch/717309_
